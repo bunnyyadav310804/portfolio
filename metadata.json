@@ -1,0 +1,6 @@
+{
+  "name": "Kolakani Bunny Portfolio",
+  "description": "A highly polished, interactive portfolio website for Kolakani Bunny, Software Developer and B.Tech CSE-DS (Data Science) student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
